@@ -1,0 +1,15 @@
+services:
+  - type: cron
+    name: auto-recipes
+    env: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "node auto-recipes.js"
+    schedule: "0 */6 * * *" # كل 6 ساعات
+    envVars:
+      - key: WORDPRESS_URL
+        value: "https://your-site.wordpress.com"
+      - key: WORDPRESS_USER
+        value: "yourusername"
+      - key: WORDPRESS_APP_PASS
+        value: "your-app-password"
