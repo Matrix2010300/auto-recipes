@@ -1,0 +1,14 @@
+{
+  "name": "auto-recipes",
+  "version": "1.0.0",
+  "description": "Automatic Cooking Recipes Publisher for WordPress",
+  "main": "auto-recipes.js",
+  "type": "module",
+  "scripts": {
+    "start": "node auto-recipes.js"
+  },
+  "dependencies": {
+    "rss-parser": "^3.12.0",
+    "node-fetch": "^3.3.2"
+  }
+}
